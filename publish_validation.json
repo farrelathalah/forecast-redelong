@@ -3,7 +3,7 @@
   "status": "pass",
   "errors": [],
   "metrics": {
-    "forecast_rows": 7596,
+    "forecast_rows": 7572,
     "locations_found": 9,
     "quantitative_sources_found": [
       "CMA",
@@ -23,7 +23,7 @@
       "UKMO"
     ],
     "operational_sources_not_valid": {
-      "CMA": "status=data_tidak_cukup, completeness=50.0%"
+      "CMA": "status=data_tidak_cukup, completeness=11.1%"
     },
     "plta_tamatue_straight_line_km": 17.83,
     "tamatue_role": "external_comparison",
@@ -31,9 +31,9 @@
     "portal": {
       "gpm1": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
@@ -43,9 +43,9 @@
       },
       "gpm2": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
@@ -55,9 +55,9 @@
       },
       "gpm3": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
@@ -67,9 +67,9 @@
       },
       "gpm4": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
@@ -79,9 +79,9 @@
       },
       "gpm5": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
@@ -91,9 +91,9 @@
       },
       "gpm6": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
@@ -103,9 +103,9 @@
       },
       "gpm_grid_tamatue": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
@@ -115,9 +115,9 @@
       },
       "plta_redelong": {
         "dates": [
-          "2026-12-03",
           "2026-12-04",
-          "2026-12-05"
+          "2026-12-05",
+          "2026-12-06"
         ],
         "valid_points": [
           24,
