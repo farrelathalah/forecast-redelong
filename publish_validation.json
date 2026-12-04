@@ -3,7 +3,7 @@
   "status": "pass",
   "errors": [],
   "metrics": {
-    "forecast_rows": 7572,
+    "forecast_rows": 7584,
     "locations_found": 9,
     "quantitative_sources_found": [
       "CMA",
@@ -23,7 +23,7 @@
       "UKMO"
     ],
     "operational_sources_not_valid": {
-      "CMA": "status=data_tidak_cukup, completeness=11.1%"
+      "CMA": "status=data_tidak_cukup, completeness=13.9%"
     },
     "plta_tamatue_straight_line_km": 17.83,
     "tamatue_role": "external_comparison",
@@ -168,7 +168,7 @@
     "evaluation_joined_observation_sources": [
       "Open-Meteo Historical Weather, Best Match"
     ],
-    "validation_proxy_refresh_status": "complete",
+    "validation_proxy_refresh_status": "already_attempted_today",
     "validation_proxy_missing_pairs": 0,
     "geospatial_history_zones": 7,
     "geospatial_history_catchment_zones": 6,
