@@ -3,7 +3,7 @@
   "status": "pass",
   "errors": [],
   "metrics": {
-    "forecast_rows": 7584,
+    "forecast_rows": 7668,
     "locations_found": 9,
     "quantitative_sources_found": [
       "CMA",
@@ -16,24 +16,23 @@
     "quantitative_source_count": 6,
     "quantitative_sources_missing": [],
     "operational_sources_valid": [
+      "CMA",
       "ECMWF",
       "GFS",
       "ICON",
       "METEOFRANCE",
       "UKMO"
     ],
-    "operational_sources_not_valid": {
-      "CMA": "status=data_tidak_cukup, completeness=13.9%"
-    },
+    "operational_sources_not_valid": {},
     "plta_tamatue_straight_line_km": 17.83,
     "tamatue_role": "external_comparison",
     "tamatue_in_catchment": false,
     "portal": {
       "gpm1": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -43,9 +42,9 @@
       },
       "gpm2": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -55,9 +54,9 @@
       },
       "gpm3": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -67,9 +66,9 @@
       },
       "gpm4": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -79,9 +78,9 @@
       },
       "gpm5": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -91,9 +90,9 @@
       },
       "gpm6": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -103,9 +102,9 @@
       },
       "gpm_grid_tamatue": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -115,9 +114,9 @@
       },
       "plta_redelong": {
         "dates": [
-          "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ],
         "valid_points": [
           24,
@@ -158,8 +157,8 @@
     "usability_basics_ok": true,
     "evaluation_state": "validasi_proxy_awal",
     "evaluation_observation_mode": "proxy_observation",
-    "evaluation_matched_location_days": 3266,
-    "evaluation_matched_unique_dates": 140,
+    "evaluation_matched_location_days": 3278,
+    "evaluation_matched_unique_dates": 141,
     "evaluation_can_claim_field_accuracy": false,
     "evaluation_can_report_preliminary_proxy_skill": true,
     "evaluation_observation_sources": [
@@ -168,7 +167,7 @@
     "evaluation_joined_observation_sources": [
       "Open-Meteo Historical Weather, Best Match"
     ],
-    "validation_proxy_refresh_status": "already_attempted_today",
+    "validation_proxy_refresh_status": "complete",
     "validation_proxy_missing_pairs": 0,
     "geospatial_history_zones": 7,
     "geospatial_history_catchment_zones": 6,
