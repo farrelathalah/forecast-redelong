@@ -2,5 +2,5 @@
 
 Buka versi HTML: `sentinel_x_report.html`.
 
-Berlaku untuk Selasa, 8 Desember 2026, 00.00–23.59 WIB
-Diperbarui Sabtu, 5 Desember 2026, 11:22 WIB
+Berlaku untuk Rabu, 9 Desember 2026, 00.00–23.59 WIB
+Diperbarui Minggu, 6 Desember 2026, 10:57 WIB
