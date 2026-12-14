@@ -18,7 +18,7 @@
         "verdict": "Dipantau",
         "points": "0",
         "http_status": "",
-        "latency_ms": "106"
+        "latency_ms": "57"
       },
       {
         "source_id": "CMA",
@@ -32,7 +32,7 @@
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "69"
+        "latency_ms": "75"
       },
       {
         "source_id": "GFS",
@@ -46,7 +46,7 @@
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "70"
+        "latency_ms": "80"
       },
       {
         "source_id": "METEOFRANCE",
@@ -60,7 +60,7 @@
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "69"
+        "latency_ms": "70"
       }
     ]
   },
