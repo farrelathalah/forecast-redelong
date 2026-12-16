@@ -11,56 +11,56 @@
   "source_court": {
     "status": "Aktif",
     "agreement": "Tinggi",
-    "summary": "7/7 sumber aktif. Agreement operasional: Tinggi.",
+    "summary": "6/7 sumber aktif. Agreement operasional: Tinggi.",
     "sources": [
       {
         "source_id": "BMKG",
-        "verdict": "Aktif",
-        "points": "10",
-        "http_status": "200",
-        "latency_ms": "179"
+        "verdict": "Dipantau",
+        "points": "0",
+        "http_status": "",
+        "latency_ms": "75"
       },
       {
         "source_id": "CMA",
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "155"
+        "latency_ms": "142"
       },
       {
         "source_id": "ECMWF",
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "181"
+        "latency_ms": "125"
       },
       {
         "source_id": "GFS",
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "186"
+        "latency_ms": "197"
       },
       {
         "source_id": "ICON",
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "142"
+        "latency_ms": "133"
       },
       {
         "source_id": "METEOFRANCE",
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "149"
+        "latency_ms": "123"
       },
       {
         "source_id": "UKMO",
         "verdict": "Aktif",
         "points": "24",
         "http_status": "200",
-        "latency_ms": "180"
+        "latency_ms": "216"
       }
     ]
   },
