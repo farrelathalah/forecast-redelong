@@ -1,0 +1,25 @@
+jam,sources_used,weight_total,coverage_status,source_list,dominant_category,confidence_score,confidence_label,temp_mean,temp_error,rh_mean,rh_error,rain_mean,rain_error,heat_index_mean,heat_index_error,%cerah,%cerah_berawan,%berawan,%hujan_ringan,%hujan_sedang,%hujan_lebat,temp_std,rh_std,rain_std,heat_index_std,sources_expected,coverage_fraction,gap_mean_minutes,gap_max_minutes
+00:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,81.2,Tinggi,19.2,+/-1.09,96.83,+/-1.77,0.15,+/-0.26,19.2,+/-1.09,0.0,0.0,66.7,33.3,0.0,0.0,1.09,1.77,0.26,1.09,7,0.8571,0.0,0.0
+01:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,81.2,Tinggi,19.08,+/-1.12,96.5,+/-1.98,0.15,+/-0.26,19.08,+/-1.12,0.0,0.0,66.7,33.3,0.0,0.0,1.12,1.98,0.26,1.12,7,0.8571,0.0,0.0
+02:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,80.9,Tinggi,19.0,+/-1.12,96.5,+/-1.98,0.3,+/-0.67,19.0,+/-1.12,0.0,16.7,66.7,16.7,0.0,0.0,1.12,1.98,0.67,1.12,7,0.8571,0.0,0.0
+03:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,80.8,Tinggi,18.95,+/-1.1,96.17,+/-2.34,0.3,+/-0.67,18.95,+/-1.1,0.0,16.7,66.7,16.7,0.0,0.0,1.1,2.34,0.67,1.1,7,0.8571,0.0,0.0
+04:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,85.0,Tinggi,18.98,+/-1.09,95.83,+/-2.73,0.3,+/-0.67,18.98,+/-1.09,0.0,0.0,83.3,16.7,0.0,0.0,1.09,2.73,0.67,1.09,7,0.8571,0.0,0.0
+05:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,77.4,Sedang,18.66,+/-0.41,95.33,+/-3.2,0.04,+/-0.05,18.66,+/-0.41,0.0,0.0,50.0,50.0,0.0,0.0,0.41,3.2,0.05,0.41,7,0.8571,0.0,0.0
+06:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,77.3,Sedang,18.62,+/-0.56,95.0,+/-3.42,0.04,+/-0.05,18.62,+/-0.56,0.0,33.3,16.7,50.0,0.0,0.0,0.56,3.42,0.05,0.56,7,0.8571,0.0,0.0
+07:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,77.3,Sedang,18.84,+/-0.63,94.5,+/-3.95,0.04,+/-0.05,18.84,+/-0.63,0.0,16.7,33.3,50.0,0.0,0.0,0.63,3.95,0.05,0.63,7,0.8571,0.0,0.0
+08:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,81.4,Tinggi,19.7,+/-0.5,93.5,+/-5.16,0.04,+/-0.04,19.7,+/-0.5,16.7,0.0,16.7,66.7,0.0,0.0,0.5,5.16,0.04,0.5,7,0.8571,0.0,0.0
+09:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,80.9,Tinggi,21.03,+/-1.13,91.5,+/-7.39,0.04,+/-0.04,21.03,+/-1.13,0.0,16.7,16.7,66.7,0.0,0.0,1.13,7.39,0.04,1.13,7,0.8571,0.0,0.0
+10:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,81.0,Tinggi,21.78,+/-1.31,93.4,+/-4.59,0.04,+/-0.04,21.78,+/-1.31,0.0,0.0,33.3,66.7,0.0,0.0,1.31,4.59,0.04,1.31,7,0.8571,0.0,0.0
+11:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,80.8,Tinggi,22.32,+/-1.48,92.4,+/-3.93,0.48,+/-0.37,22.32,+/-1.48,0.0,16.7,0.0,66.7,0.0,16.7,1.48,3.93,0.37,1.48,7,0.8571,0.0,0.0
+12:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,85.0,Tinggi,22.65,+/-1.56,91.2,+/-3.31,0.5,+/-0.35,22.65,+/-1.56,0.0,0.0,0.0,83.3,0.0,16.7,1.56,3.31,0.35,1.56,7,0.8571,0.0,0.0
+13:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,85.1,Tinggi,22.77,+/-1.42,90.0,+/-3.03,0.55,+/-0.31,22.77,+/-1.42,0.0,0.0,0.0,83.3,0.0,16.7,1.42,3.03,0.31,1.42,7,0.8571,0.0,0.0
+14:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,84.9,Tinggi,22.82,+/-1.23,85.5,+/-6.63,0.49,+/-0.31,22.82,+/-1.23,0.0,0.0,16.7,83.3,0.0,0.0,1.23,6.63,0.31,1.23,7,0.8571,0.0,0.0
+15:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,85.0,Tinggi,22.82,+/-1.14,85.17,+/-4.22,0.56,+/-0.41,22.82,+/-1.14,0.0,0.0,16.7,83.3,0.0,0.0,1.14,4.22,0.41,1.14,7,0.8571,0.0,0.0
+16:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,85.2,Tinggi,22.57,+/-1.17,86.33,+/-3.68,0.48,+/-0.29,22.57,+/-1.17,0.0,0.0,16.7,83.3,0.0,0.0,1.17,3.68,0.29,1.17,7,0.8571,0.0,0.0
+17:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,81.1,Tinggi,22.02,+/-1.13,89.83,+/-3.24,0.2,+/-0.27,22.02,+/-1.13,0.0,0.0,33.3,66.7,0.0,0.0,1.13,3.24,0.27,1.13,7,0.8571,0.0,0.0
+18:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,81.2,Tinggi,21.33,+/-1.06,94.67,+/-2.13,0.28,+/-0.31,21.33,+/-1.06,0.0,0.0,33.3,66.7,0.0,0.0,1.06,2.13,0.31,1.06,7,0.8571,0.0,0.0
+19:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Hujan Ringan,81.2,Tinggi,20.68,+/-1.12,97.83,+/-1.77,0.22,+/-0.25,20.68,+/-1.12,0.0,0.0,33.3,66.7,0.0,0.0,1.12,1.77,0.25,1.12,7,0.8571,0.0,0.0
+20:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,77.2,Sedang,20.27,+/-1.14,98.0,+/-1.63,0.06,+/-0.07,20.27,+/-1.14,16.7,0.0,50.0,33.3,0.0,0.0,1.14,1.63,0.07,1.14,7,0.8571,0.0,0.0
+21:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,77.2,Sedang,19.87,+/-1.29,98.0,+/-1.1,0.03,+/-0.04,19.87,+/-1.29,16.7,0.0,50.0,33.3,0.0,0.0,1.29,1.1,0.04,1.29,7,0.8571,0.0,0.0
+22:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,77.1,Sedang,19.62,+/-1.41,96.75,+/-0.43,0.03,+/-0.04,19.62,+/-1.41,16.7,0.0,50.0,33.3,0.0,0.0,1.41,0.43,0.04,1.41,7,0.8571,0.0,0.0
+23:00,6,6.0,cukup,"CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",Berawan,77.1,Sedang,19.43,+/-1.4,95.75,+/-0.43,0.1,+/-0.15,19.43,+/-1.4,0.0,16.7,50.0,33.3,0.0,0.0,1.4,0.43,0.15,1.4,7,0.8571,0.0,0.0
