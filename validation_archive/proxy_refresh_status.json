@@ -1,20 +1,20 @@
 {
   "status": "complete",
   "proxy_strategy": "imerg-primary-openmeteo-analysis-fallback-chirps-reference-v2",
-  "attempt_date_wib": "2026-12-24",
+  "attempt_date_wib": "2026-12-25",
   "archive": {
-    "archive_runs_found": 301,
-    "archive_runs_eligible": 301,
-    "eligible_archive_daily_rows_before_dedup": 7186,
-    "eligible_archive_daily_rows": 3854,
+    "archive_runs_found": 302,
+    "archive_runs_eligible": 302,
+    "eligible_archive_daily_rows_before_dedup": 7210,
+    "eligible_archive_daily_rows": 3878,
     "selection_policy": "earliest issue per issue-date, target-date, and location"
   },
   "primary_proxy": "Open-Meteo Historical Weather, Best Match",
   "primary_proxy_file": "rain_proxy_daily_primary.csv",
   "requested_date_start": "2026-07-16",
-  "requested_date_end": "2026-12-23",
-  "expected_pairs": 1903,
-  "available_pairs": 1903,
+  "requested_date_end": "2026-12-24",
+  "expected_pairs": 1915,
+  "available_pairs": 1915,
   "missing_pairs": 0,
   "downloaded_rows_this_attempt": {
     "imerg": 0,
@@ -26,7 +26,7 @@
       "available_pairs": 0
     },
     "openmeteo_historical": {
-      "available_pairs": 1903
+      "available_pairs": 1915
     },
     "chirps": {
       "available_pairs": 0
