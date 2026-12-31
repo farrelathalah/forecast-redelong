@@ -1,0 +1,182 @@
+{
+  "schema_version": "forecast-redelong-rainfall-discharge-v1",
+  "status": "provisional_proxy_calibrated",
+  "issue_time_wib": "2026-12-31T10:45:46.312940+07:00",
+  "forecast_start_wib": "2026-12-31T11:00:00+07:00",
+  "model": "daily ARX(1) rainfall-routing model",
+  "parameters": {
+    "intercept_m3s": 0.4535302320278637,
+    "recession_coefficient": 0.9438053918508643,
+    "rainfall_response_m3s_per_mm": 0.15120450879054625,
+    "training_start": "2000-01-02",
+    "training_end": "2017-12-31",
+    "training_rows": 6574,
+    "validation_start": "2018-01-01",
+    "validation_end": "2024-12-12",
+    "validation_rows": 2538
+  },
+  "calibration_reference": {
+    "schema_version": "forecast-redelong-glofas-proxy-v1",
+    "site_name": "PLTA Redelong",
+    "source": "GloFAS v4 via Open-Meteo Flood API",
+    "source_url": "https://open-meteo.com/en/docs/flood-api",
+    "upstream_source": "Copernicus Emergency Management Service Global Flood Awareness System (GloFAS v4)",
+    "usage_note": "Open-Meteo public access is suitable for prototype/non-commercial use; confirm the applicable licence or use an approved Copernicus service before corporate production deployment.",
+    "observation_type": "simulated_gridded_discharge_proxy",
+    "request_coordinate": [
+      4.748139,
+      96.977344
+    ],
+    "selected_grid_coordinate": [
+      4.725006,
+      96.975006
+    ],
+    "selected_grid_elevation_m": 1093.0,
+    "timezone": "Asia/Jakarta",
+    "history_start": "2000-01-01",
+    "history_end": "2026-12-30",
+    "history_rows": 9861,
+    "current_rows": 24,
+    "unit": "m3/s",
+    "disclaimer": "GloFAS is a simulated gridded river-discharge product, not an AWLR or direct discharge observation at PLTA Redelong. Grid-to-river matching and licensing must be confirmed before production operational use."
+  },
+  "validation_scope": "rainfall-runoff transform hindcast using historical IMERG forcing against GloFAS simulated discharge; not end-to-end forecast skill",
+  "end_to_end_validation": {
+    "status": "preliminary_proxy_skill",
+    "matched_pairs": 486,
+    "minimum_samples_to_report_preliminary_skill": 30,
+    "metrics": [
+      {
+        "lead_day": 1,
+        "n_samples": 163,
+        "mae_m3s": 5.0629542484,
+        "rmse_m3s": 7.6131734458,
+        "bias_m3s": 0.6320787077,
+        "nse": 0.8201662492,
+        "kge": 0.8890188322,
+        "correlation": 0.9070102322
+      },
+      {
+        "lead_day": 2,
+        "n_samples": 162,
+        "mae_m3s": 7.6706305526,
+        "rmse_m3s": 10.9818528968,
+        "bias_m3s": 1.3374578162,
+        "nse": 0.6230534155,
+        "kge": 0.7776237932,
+        "correlation": 0.8004708307
+      },
+      {
+        "lead_day": 3,
+        "n_samples": 161,
+        "mae_m3s": 8.4667275525,
+        "rmse_m3s": 12.0367746956,
+        "bias_m3s": 1.7310343199,
+        "nse": 0.5499095322,
+        "kge": 0.7209463217,
+        "correlation": 0.7568253129
+      }
+    ]
+  },
+  "can_claim_field_accuracy": false,
+  "forecast": [
+    {
+      "lead_day": 1,
+      "window_start_wib": "2026-12-31T11:00:00+07:00",
+      "window_end_wib": "2027-01-01T11:00:00+07:00",
+      "rain_mean_mm": 1.974127315,
+      "rain_p10_mm": 0.1,
+      "rain_p90_mm": 4.5564247558,
+      "model_count": 6,
+      "model_list": "CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",
+      "valid_date": "2026-12-31",
+      "initial_discharge_proxy_m3s": 23.15,
+      "discharge_forecast_m3s": 22.6011220043,
+      "discharge_scenario_low_m3s": 16.1534034745,
+      "discharge_scenario_high_m3s": 29.1559190502,
+      "glofas_reference_m3s": 22.57,
+      "glofas_reference_p25_m3s": 20.88,
+      "glofas_reference_p75_m3s": 23.55,
+      "hindcast_rmse_m3s": 6.1643420298,
+      "status": "provisional_proxy_calibrated"
+    },
+    {
+      "lead_day": 2,
+      "window_start_wib": "2027-01-01T11:00:00+07:00",
+      "window_end_wib": "2027-01-02T11:00:00+07:00",
+      "rain_mean_mm": 8.2538574508,
+      "rain_p10_mm": 2.8589831239,
+      "rain_p90_mm": 16.1475892285,
+      "model_count": 6,
+      "model_list": "CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",
+      "valid_date": "2027-01-01",
+      "initial_discharge_proxy_m3s": 23.15,
+      "discharge_forecast_m3s": 23.0326115031,
+      "discharge_scenario_low_m3s": 12.1767062583,
+      "discharge_scenario_high_m3s": 34.367416542,
+      "glofas_reference_m3s": 20.34,
+      "glofas_reference_p25_m3s": 19.84,
+      "glofas_reference_p75_m3s": 20.36,
+      "hindcast_rmse_m3s": 9.7727236535,
+      "status": "provisional_proxy_calibrated"
+    },
+    {
+      "lead_day": 3,
+      "window_start_wib": "2027-01-02T11:00:00+07:00",
+      "window_end_wib": "2027-01-03T11:00:00+07:00",
+      "rain_mean_mm": 3.8500859845,
+      "rain_p10_mm": 1.9222044388,
+      "rain_p90_mm": 6.6026254069,
+      "model_count": 6,
+      "model_list": "CMA,ECMWF,GFS,ICON,METEOFRANCE,UKMO",
+      "valid_date": "2027-01-02",
+      "initial_discharge_proxy_m3s": 23.15,
+      "discharge_forecast_m3s": 22.7739835171,
+      "discharge_scenario_low_m3s": 9.7440310707,
+      "discharge_scenario_high_m3s": 36.3806161606,
+      "glofas_reference_m3s": 24.03,
+      "glofas_reference_p25_m3s": 18.79,
+      "glofas_reference_p75_m3s": 21.03,
+      "hindcast_rmse_m3s": 11.7161354381,
+      "status": "provisional_proxy_calibrated"
+    }
+  ],
+  "validation": [
+    {
+      "lead_day": 1,
+      "n_samples": 2538,
+      "mae_m3s": 3.3597593703,
+      "rmse_m3s": 6.1643420298,
+      "bias_m3s": -0.1079733881,
+      "nse": 0.9179703148,
+      "kge": 0.938348078,
+      "correlation": 0.9581261886
+    },
+    {
+      "lead_day": 2,
+      "n_samples": 2537,
+      "mae_m3s": 5.4996275769,
+      "rmse_m3s": 9.7727236535,
+      "bias_m3s": -0.2106266441,
+      "nse": 0.7939093502,
+      "kge": 0.8605498293,
+      "correlation": 0.8913314029
+    },
+    {
+      "lead_day": 3,
+      "n_samples": 2536,
+      "mae_m3s": 6.8477001532,
+      "rmse_m3s": 11.7161354381,
+      "bias_m3s": -0.3064105087,
+      "nse": 0.7039081846,
+      "kge": 0.7957595968,
+      "correlation": 0.8398009022
+    }
+  ],
+  "limitations": [
+    "No on-site AWLR or measured discharge is available.",
+    "GloFAS is a gridded simulated proxy and river-grid selection needs engineering confirmation.",
+    "Rainfall P10-P90 is inter-model spread, not a calibrated probability interval.",
+    "Reservoir/intake operation, losses, travel time below daily scale, and turbine constraints are not modelled."
+  ]
+}
