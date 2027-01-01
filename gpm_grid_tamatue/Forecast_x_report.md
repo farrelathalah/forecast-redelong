@@ -2,5 +2,5 @@
 
 Buka versi HTML: `sentinel_x_report.html`.
 
-Berlaku untuk Minggu, 3 Januari 2027, 00.00–23.59 WIB
-Diperbarui Kamis, 31 Desember 2026, 10:44 WIB
+Berlaku untuk Senin, 4 Januari 2027, 00.00–23.59 WIB
+Diperbarui Jumat, 1 Januari 2027, 10:49 WIB

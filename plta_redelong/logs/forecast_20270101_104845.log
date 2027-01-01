@@ -1,0 +1,42 @@
+2027-01-01 03:48:45,056 INFO Log file: /home/runner/work/forecast-redelong/forecast-redelong/outputs/plta_redelong/logs/forecast_20270101_104845.log
+2027-01-01 03:48:45,056 INFO Output dir: /home/runner/work/forecast-redelong/forecast-redelong/outputs/plta_redelong
+2027-01-01 03:48:45,056 INFO Metadata lokasi: slug=plta_redelong adm4=11.17.05.2002 bmkg_point=Bale Redelong area_level=outlet_reference proxy_bmkg=True
+2027-01-01 03:48:45,056 INFO Koordinat: lat=4.748139 lon=96.977344 timezone=Asia/Jakarta
+2027-01-01 03:48:45,056 INFO Catatan lokasi: Forecast Redelong representative point. BMKG ADM4 reference: 11.17.05.2002 (Bale Redelong). Initial BMKG reference for Forecast Redelong Spatial role: outlet_reference. Titik referensi PLTA; tidak diberi bobot luas.
+2027-01-01 03:48:45,056 INFO Locations file: /home/runner/work/forecast-redelong/forecast-redelong/locations.json
+2027-01-01 03:48:45,056 INFO Mulai proses untuk lokasi PLTA Redelong
+2027-01-01 03:48:45,056 INFO Target date: 2027-01-02
+2027-01-01 03:48:45,056 INFO Target hours: 00:00, 01:00, 02:00, 03:00, 04:00, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00, 23:00
+2027-01-01 03:48:45,056 INFO Sumber aktif: BMKG, ECMWF, GFS, ICON, CMA, METEOFRANCE, UKMO
+2027-01-01 03:48:45,056 INFO Bobot aktif: BMKG=1.35, CMA=1.0, ECMWF=1.0, GFS=1.0, ICON=1.0, KMA=0.9, METEOFRANCE=1.0, METNO=1.0, UKMO=1.0
+2027-01-01 03:48:45,585 INFO Selesai.
+2027-01-01 03:48:45,585 INFO Sumber sukses: 7/7
+2027-01-01 03:48:45,585 INFO Total forecast point: 168
+2027-01-01 03:48:45,585 INFO BMKG: OK (24/24 point) http=200 t=66ms 
+2027-01-01 03:48:45,585 INFO CMA: OK (24/24 point) http=200 t=71ms 
+2027-01-01 03:48:45,585 INFO ECMWF: OK (24/24 point) http=200 t=72ms 
+2027-01-01 03:48:45,585 INFO GFS: OK (24/24 point) http=200 t=50ms 
+2027-01-01 03:48:45,585 INFO ICON: OK (24/24 point) http=200 t=106ms 
+2027-01-01 03:48:45,585 INFO METEOFRANCE: OK (24/24 point) http=200 t=43ms 
+2027-01-01 03:48:45,585 INFO UKMO: OK (24/24 point) http=200 t=126ms 
+2027-01-01 03:48:45,588 INFO Log file: /home/runner/work/forecast-redelong/forecast-redelong/outputs/plta_redelong/logs/forecast_20270101_104845.log
+2027-01-01 03:48:45,588 INFO Output dir: /home/runner/work/forecast-redelong/forecast-redelong/outputs/plta_redelong
+2027-01-01 03:48:45,588 INFO Metadata lokasi: slug=plta_redelong adm4=11.17.05.2002 bmkg_point=Bale Redelong area_level=outlet_reference proxy_bmkg=True
+2027-01-01 03:48:45,588 INFO Koordinat: lat=4.748139 lon=96.977344 timezone=Asia/Jakarta
+2027-01-01 03:48:45,588 INFO Catatan lokasi: Forecast Redelong representative point. BMKG ADM4 reference: 11.17.05.2002 (Bale Redelong). Initial BMKG reference for Forecast Redelong Spatial role: outlet_reference. Titik referensi PLTA; tidak diberi bobot luas.
+2027-01-01 03:48:45,588 INFO Locations file: /home/runner/work/forecast-redelong/forecast-redelong/locations.json
+2027-01-01 03:48:45,588 INFO Mulai proses untuk lokasi PLTA Redelong
+2027-01-01 03:48:45,588 INFO Target date: 2027-01-03
+2027-01-01 03:48:45,588 INFO Target hours: 00:00, 01:00, 02:00, 03:00, 04:00, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00, 23:00
+2027-01-01 03:48:45,588 INFO Sumber aktif: BMKG, ECMWF, GFS, ICON, CMA, METEOFRANCE, UKMO
+2027-01-01 03:48:45,588 INFO Bobot aktif: BMKG=1.35, CMA=1.0, ECMWF=1.0, GFS=1.0, ICON=1.0, KMA=0.9, METEOFRANCE=1.0, METNO=1.0, UKMO=1.0
+2027-01-01 03:48:46,103 INFO Selesai.
+2027-01-01 03:48:46,103 INFO Sumber sukses: 7/7
+2027-01-01 03:48:46,103 INFO Total forecast point: 168
+2027-01-01 03:48:46,103 INFO BMKG: OK (24/24 point) http=200 t=81ms 
+2027-01-01 03:48:46,103 INFO CMA: OK (24/24 point) http=200 t=42ms 
+2027-01-01 03:48:46,103 INFO ECMWF: OK (24/24 point) http=200 t=122ms 
+2027-01-01 03:48:46,103 INFO GFS: OK (24/24 point) http=200 t=44ms 
+2027-01-01 03:48:46,103 INFO ICON: OK (24/24 point) http=200 t=61ms 
+2027-01-01 03:48:46,103 INFO METEOFRANCE: OK (24/24 point) http=200 t=83ms 
+2027-01-01 03:48:46,103 INFO UKMO: OK (24/24 point) http=200 t=75ms 
