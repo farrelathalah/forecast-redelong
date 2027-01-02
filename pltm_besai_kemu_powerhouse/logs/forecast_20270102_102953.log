@@ -1,0 +1,85 @@
+2027-01-02 03:29:53,134 INFO Log file: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse/logs/forecast_20270102_102953.log
+2027-01-02 03:29:53,134 INFO Output dir: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse
+2027-01-02 03:29:53,134 INFO Metadata lokasi: slug=pltm_besai_kemu_powerhouse adm4=18.08.03.2017 bmkg_point=Kemu area_level=independent_site_engineering_point proxy_bmkg=True
+2027-01-02 03:29:53,134 INFO Koordinat: lat=-4.837533333 lon=104.510075 timezone=Asia/Jakarta
+2027-01-02 03:29:53,134 INFO Catatan lokasi: Powerhouse Besai Kemu engineering forecast reference for PLTM Besai Kemu. The catchment polygon remains pending.
+2027-01-02 03:29:53,134 INFO Locations file: /home/runner/work/forecast-redelong/forecast-redelong/locations.json
+2027-01-02 03:29:53,134 INFO Mulai proses untuk lokasi Powerhouse Besai Kemu
+2027-01-02 03:29:53,134 INFO Target date: 2027-01-02
+2027-01-02 03:29:53,134 INFO Target hours: 00:00, 01:00, 02:00, 03:00, 04:00, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00, 23:00
+2027-01-02 03:29:53,134 INFO Sumber aktif: BMKG, ECMWF, GFS, ICON, CMA, METEOFRANCE, UKMO
+2027-01-02 03:29:53,134 INFO Bobot aktif: BMKG=1.35, CMA=1.0, ECMWF=1.0, GFS=1.0, ICON=1.0, KMA=0.9, METEOFRANCE=1.0, METNO=1.0, UKMO=1.0
+2027-01-02 03:29:53,358 INFO Selesai.
+2027-01-02 03:29:53,358 INFO Sumber sukses: 7/7
+2027-01-02 03:29:53,358 INFO Total forecast point: 160
+2027-01-02 03:29:53,358 INFO BMKG: OK (16/24 point) http=200 t=63ms 
+2027-01-02 03:29:53,358 INFO CMA: OK (24/24 point) http=200 t=27ms 
+2027-01-02 03:29:53,358 INFO ECMWF: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,358 INFO GFS: OK (24/24 point) http=200 t=30ms 
+2027-01-02 03:29:53,358 INFO ICON: OK (24/24 point) http=200 t=28ms 
+2027-01-02 03:29:53,358 INFO METEOFRANCE: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,358 INFO UKMO: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,361 INFO Log file: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse/logs/forecast_20270102_102953.log
+2027-01-02 03:29:53,361 INFO Output dir: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse
+2027-01-02 03:29:53,361 INFO Metadata lokasi: slug=pltm_besai_kemu_powerhouse adm4=18.08.03.2017 bmkg_point=Kemu area_level=independent_site_engineering_point proxy_bmkg=True
+2027-01-02 03:29:53,361 INFO Koordinat: lat=-4.837533333 lon=104.510075 timezone=Asia/Jakarta
+2027-01-02 03:29:53,361 INFO Catatan lokasi: Powerhouse Besai Kemu engineering forecast reference for PLTM Besai Kemu. The catchment polygon remains pending.
+2027-01-02 03:29:53,361 INFO Locations file: /home/runner/work/forecast-redelong/forecast-redelong/locations.json
+2027-01-02 03:29:53,361 INFO Mulai proses untuk lokasi Powerhouse Besai Kemu
+2027-01-02 03:29:53,361 INFO Target date: 2027-01-03
+2027-01-02 03:29:53,361 INFO Target hours: 00:00, 01:00, 02:00, 03:00, 04:00, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00, 23:00
+2027-01-02 03:29:53,361 INFO Sumber aktif: BMKG, ECMWF, GFS, ICON, CMA, METEOFRANCE, UKMO
+2027-01-02 03:29:53,361 INFO Bobot aktif: BMKG=1.35, CMA=1.0, ECMWF=1.0, GFS=1.0, ICON=1.0, KMA=0.9, METEOFRANCE=1.0, METNO=1.0, UKMO=1.0
+2027-01-02 03:29:53,592 INFO Selesai.
+2027-01-02 03:29:53,592 INFO Sumber sukses: 7/7
+2027-01-02 03:29:53,592 INFO Total forecast point: 168
+2027-01-02 03:29:53,592 INFO BMKG: OK (24/24 point) http=200 t=61ms 
+2027-01-02 03:29:53,592 INFO CMA: OK (24/24 point) http=200 t=32ms 
+2027-01-02 03:29:53,592 INFO ECMWF: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,592 INFO GFS: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,592 INFO ICON: OK (24/24 point) http=200 t=28ms 
+2027-01-02 03:29:53,592 INFO METEOFRANCE: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,592 INFO UKMO: OK (24/24 point) http=200 t=31ms 
+2027-01-02 03:29:53,594 INFO Log file: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse/logs/forecast_20270102_102953.log
+2027-01-02 03:29:53,594 INFO Output dir: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse
+2027-01-02 03:29:53,594 INFO Metadata lokasi: slug=pltm_besai_kemu_powerhouse adm4=18.08.03.2017 bmkg_point=Kemu area_level=independent_site_engineering_point proxy_bmkg=True
+2027-01-02 03:29:53,594 INFO Koordinat: lat=-4.837533333 lon=104.510075 timezone=Asia/Jakarta
+2027-01-02 03:29:53,594 INFO Catatan lokasi: Powerhouse Besai Kemu engineering forecast reference for PLTM Besai Kemu. The catchment polygon remains pending.
+2027-01-02 03:29:53,594 INFO Locations file: /home/runner/work/forecast-redelong/forecast-redelong/locations.json
+2027-01-02 03:29:53,595 INFO Mulai proses untuk lokasi Powerhouse Besai Kemu
+2027-01-02 03:29:53,595 INFO Target date: 2027-01-04
+2027-01-02 03:29:53,595 INFO Target hours: 00:00, 01:00, 02:00, 03:00, 04:00, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00, 23:00
+2027-01-02 03:29:53,595 INFO Sumber aktif: BMKG, ECMWF, GFS, ICON, CMA, METEOFRANCE, UKMO
+2027-01-02 03:29:53,595 INFO Bobot aktif: BMKG=1.35, CMA=1.0, ECMWF=1.0, GFS=1.0, ICON=1.0, KMA=0.9, METEOFRANCE=1.0, METNO=1.0, UKMO=1.0
+2027-01-02 03:29:53,822 INFO Selesai.
+2027-01-02 03:29:53,822 INFO Sumber sukses: 7/7
+2027-01-02 03:29:53,822 INFO Total forecast point: 168
+2027-01-02 03:29:53,822 INFO BMKG: OK (24/24 point) http=200 t=59ms 
+2027-01-02 03:29:53,822 INFO CMA: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,822 INFO ECMWF: OK (24/24 point) http=200 t=28ms 
+2027-01-02 03:29:53,822 INFO GFS: OK (24/24 point) http=200 t=31ms 
+2027-01-02 03:29:53,822 INFO ICON: OK (24/24 point) http=200 t=28ms 
+2027-01-02 03:29:53,822 INFO METEOFRANCE: OK (24/24 point) http=200 t=30ms 
+2027-01-02 03:29:53,822 INFO UKMO: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:53,824 INFO Log file: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse/logs/forecast_20270102_102953.log
+2027-01-02 03:29:53,824 INFO Output dir: /home/runner/work/forecast-redelong/forecast-redelong/outputs/pltm_besai_kemu_powerhouse
+2027-01-02 03:29:53,824 INFO Metadata lokasi: slug=pltm_besai_kemu_powerhouse adm4=18.08.03.2017 bmkg_point=Kemu area_level=independent_site_engineering_point proxy_bmkg=True
+2027-01-02 03:29:53,824 INFO Koordinat: lat=-4.837533333 lon=104.510075 timezone=Asia/Jakarta
+2027-01-02 03:29:53,824 INFO Catatan lokasi: Powerhouse Besai Kemu engineering forecast reference for PLTM Besai Kemu. The catchment polygon remains pending.
+2027-01-02 03:29:53,824 INFO Locations file: /home/runner/work/forecast-redelong/forecast-redelong/locations.json
+2027-01-02 03:29:53,824 INFO Mulai proses untuk lokasi Powerhouse Besai Kemu
+2027-01-02 03:29:53,824 INFO Target date: 2027-01-05
+2027-01-02 03:29:53,824 INFO Target hours: 00:00, 01:00, 02:00, 03:00, 04:00, 05:00, 06:00, 07:00, 08:00, 09:00, 10:00, 11:00, 12:00, 13:00, 14:00, 15:00, 16:00, 17:00, 18:00, 19:00, 20:00, 21:00, 22:00, 23:00
+2027-01-02 03:29:53,824 INFO Sumber aktif: BMKG, ECMWF, GFS, ICON, CMA, METEOFRANCE, UKMO
+2027-01-02 03:29:53,824 INFO Bobot aktif: BMKG=1.35, CMA=1.0, ECMWF=1.0, GFS=1.0, ICON=1.0, KMA=0.9, METEOFRANCE=1.0, METNO=1.0, UKMO=1.0
+2027-01-02 03:29:53,885 INFO BMKG gagal (host=api.bmkg.go.id): BMKG tidak mengembalikan kandidat untuk target date
+2027-01-02 03:29:54,054 INFO Selesai.
+2027-01-02 03:29:54,054 INFO Sumber sukses: 6/7
+2027-01-02 03:29:54,054 INFO Total forecast point: 144
+2027-01-02 03:29:54,054 INFO BMKG: FAIL (0/24 point) t=60ms BMKG tidak mengembalikan kandidat untuk target date
+2027-01-02 03:29:54,054 INFO CMA: OK (24/24 point) http=200 t=29ms 
+2027-01-02 03:29:54,054 INFO ECMWF: OK (24/24 point) http=200 t=28ms 
+2027-01-02 03:29:54,054 INFO GFS: OK (24/24 point) http=200 t=30ms 
+2027-01-02 03:29:54,054 INFO ICON: OK (24/24 point) http=200 t=34ms 
+2027-01-02 03:29:54,054 INFO METEOFRANCE: OK (24/24 point) http=200 t=27ms 
+2027-01-02 03:29:54,054 INFO UKMO: OK (24/24 point) http=200 t=30ms 
